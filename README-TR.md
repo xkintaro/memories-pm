@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -51,7 +51,9 @@
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`HTML` · `CSS` · `JavaScript`
+- `HTML`: sayfa yapısı
+- `CSS`: stil
+- `JavaScript`: ekran görüntülerini büyütme
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -75,5 +77,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
